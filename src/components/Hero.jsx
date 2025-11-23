@@ -2,7 +2,7 @@ import React from 'react'
 import { motion } from "framer-motion";
 const Hero = () => {
   return (
-    <section className="px-10 py-20 mt-15 grid md:grid-cols-2 gap-12 items-center ">
+    <section className="px-10 py-20 mt-15 grid md:grid-cols-2 gap-20 sm:gap-20 md:gap-12 items-center ">
     <motion.div
       initial={{ opacity: 0, y: 50 }}
       animate={{ opacity: 1, y: 0 }}

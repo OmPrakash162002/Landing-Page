@@ -27,7 +27,7 @@ const Services = () => {
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: index * 0.2 }}
             viewport={{ once: true }}
-            className={` flex flex-col justify-around rounded-2xl align-center md:w-140 w-85 md:h-full h-100  bg-gray-800 p-5 gap-5 border border-white  mb-10 ml-6 hover:scale-105 duration-300 transform transition-transform   ${
+            className={` flex flex-col justify-around rounded-2xl align-center md:w-140 w-85 md:h-full h-40  bg-gray-800 p-5 gap-5 border border-white  mb-10 ml-6 hover:scale-105 duration-300 transform transition-transform   ${
               index % 2 === 0 ? "md:ml-50 md:mr-auto " : "md:ml-auto md:mr-50 "
             } relative`}
           >

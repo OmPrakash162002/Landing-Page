@@ -35,7 +35,7 @@ export default function CustomCursor() {
 
       {/* Ambient glowing background */}
       <motion.div
-        className="fixed top-0 left-0 w-40 h-40 rounded-full bg-white/20 blur-3xl pointer-events-none z-0"
+        className="fixed top-0 left-0 w-40 h-40 rounded-full bg-white/30 blur-3xl pointer-events-none z-0"
         animate={{
           x: position.x - 80,
           y: position.y - 80,

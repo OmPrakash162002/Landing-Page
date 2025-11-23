@@ -35,7 +35,7 @@ const [menu, setMenu] = useState(true);
     <header className={`flex justify-between items-center px-10 py-6 shadow-sm backdrop-blur-2xl sticky top-0 z-50 ${isScrolle
      ? " bg-opacity-50 backdrop-blur-md shadow-md"
      : "bg-transparent"}`}>
-    <h1 className="text-3xl font-bold tracking-wide">Growth</h1>
+    <h1 className="text-3xl font-bold tracking-wide">Growth.</h1>
     <div>
         <ul className=" hidden md:flex flex-row justify-between gap-10.5 cursor-pointer ">
           {menuItems.map((item) => (

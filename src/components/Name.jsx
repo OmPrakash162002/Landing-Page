@@ -1,11 +1,11 @@
 import React from 'react'
 
-const about2 = () => {
+const Name = () => {
   return (
     <div>
-      hello about 2
+      hello name
     </div>
   )
 }
 
-export default about2
+export default Name
